@@ -1,0 +1,10 @@
+year,hbm_market_usd_b,dram_market_usd_b,nand_market_usd_b,ai_server_units_m,hyperscaler_capex_usd_b,gpu_datacenter_shipments_m,note
+2022,2.7,80.0,60.0,0.6,150,2.7,Pre-ChatGPT baseline; memory in downcycle
+2023,5.5,52.0,39.0,1.2,172,3.8,Memory downcycle trough; ChatGPT triggers AI capex wave
+2024,16.0,97.0,67.0,2.0,223,5.5,HBM3E ramp for Blackwell; DRAM recovery begins
+2025,34.0,155.0,85.0,2.9,330,7.5,HBM sold out; DRAM contract prices surge in H2
+2026,55.0,205.0,105.0,3.8,450,9.5,HBM4 ramp for Rubin; memory supercycle peak-growth year (est.)
+2027,72.0,235.0,120.0,4.6,520,11.5,HBM4E; new fab supply starts arriving (est.)
+2028,88.0,250.0,130.0,5.3,570,13.0,Supply catches up; cycle risk rises (est.)
+2029,100.0,255.0,135.0,5.9,600,14.0,DDR6 / CXL adoption broadens demand (est.)
+2030,112.0,265.0,142.0,6.4,630,15.0,Micron NY and Yongin clusters add supply (est.)

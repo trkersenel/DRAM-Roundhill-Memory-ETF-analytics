@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+catboost_info/
+# raw & processed data are reproducible via run_pipeline.py;
+# keep the hand-curated research CSVs under version control
+data/raw/
+data/processed/
+!data/research/

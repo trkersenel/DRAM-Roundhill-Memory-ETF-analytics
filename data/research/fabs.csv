@@ -1,0 +1,30 @@
+fab,company,location,country,lat,lon,type,status,year_operational,investment_usd_b,note
+Hwaseong Campus,Samsung,Hwaseong,South Korea,37.1996,127.0771,DRAM / NAND / Foundry,Operational,2001,60.0,Core Samsung memory + foundry campus
+Pyeongtaek Campus (P1-P4),Samsung,Pyeongtaek,South Korea,36.9921,127.1129,DRAM / NAND / HBM,Operational,2017,100.0,World's largest memory fab complex; P4 ramping mid-2020s
+Yongin Cluster,Samsung,Yongin,South Korea,37.2411,127.1776,DRAM / Foundry,Under construction,2030,230.0,Korean mega-cluster plan through the 2040s
+Icheon Campus (M14/M16),SK Hynix,Icheon,South Korea,37.2720,127.4350,DRAM / HBM,Operational,1984,40.0,HBM packaging and leading-edge DRAM
+Cheongju Campus (M15/M15X),SK Hynix,Cheongju,South Korea,36.6424,127.4890,NAND / DRAM,Operational,2018,20.0,M15X converted to DRAM/HBM for AI demand
+Yongin Cluster Fab 1,SK Hynix,Yongin,South Korea,37.1500,127.2000,DRAM / HBM,Under construction,2027,90.0,First of four planned fabs in SK Hynix mega cluster
+West Lafayette Packaging,SK Hynix,Indiana,USA,40.4259,-86.9081,HBM advanced packaging,Under construction,2028,4.09,First US HBM packaging plant + Purdue R&D
+Boise ID1,Micron,Idaho,USA,43.5646,-116.2223,DRAM,Under construction,2027,15.0,First new US DRAM fab in 20+ years; first output 2H-2027
+Boise ID2,Micron,Idaho,USA,43.5646,-116.2223,DRAM,Under construction,2028,10.0,Second Boise fab accelerated with reallocated CHIPS funds
+Clay NY Fab 1,Micron,New York,USA,43.1897,-76.1745,DRAM,Under construction,2030,25.0,Groundbreaking Jan-2026; part of up to $100B four-fab site
+Clay NY Fab 2,Micron,New York,USA,43.1897,-76.1745,DRAM,Planned,2033,25.0,Construction from late 2030
+Hiroshima Fab,Micron,Hiroshima,Japan,34.3853,132.4553,DRAM / HBM,Operational,2013,14.0,Former Elpida site; EUV DRAM and HBM output
+Taichung / Taoyuan Fabs,Micron,Taichung,Taiwan,24.1477,120.6736,DRAM,Operational,2013,10.0,Former Inotera/Rexchip sites; large share of Micron bits
+Singapore NAND Fabs,Micron,Singapore,Singapore,1.3521,103.8198,NAND,Operational,2007,15.0,Micron NAND center of gravity; HBM packaging added 2026+
+Xi'an NAND Fab,Samsung,Xi'an,China,34.3416,108.9398,NAND,Operational,2014,25.0,Exposed to US-China export control risk
+Wuxi DRAM Fab,SK Hynix,Wuxi,China,31.4912,120.3119,DRAM,Operational,2006,20.0,Legacy-node DRAM; equipment upgrade restrictions apply
+Dalian NAND Fab,SK Hynix,Dalian,China,38.9140,121.6147,NAND,Operational,2010,9.0,Acquired from Intel in 2021
+Yokkaichi Plant,Kioxia (with SanDisk JV),Yokkaichi,Japan,34.9652,136.6245,NAND,Operational,1992,30.0,World's largest NAND site; SanDisk JV capacity
+Kitakami K2,Kioxia,Kitakami,Japan,39.2867,141.1133,NAND,Operational,2025,5.5,New NAND fab ramping with government subsidy
+Fab 21 Phase 1,TSMC,Arizona,USA,33.7712,-112.0741,Logic (4nm),Operational,2025,12.0,Producing for Apple and NVIDIA
+Fab 21 Phase 2,TSMC,Arizona,USA,33.7712,-112.0741,Logic (3nm),Under construction,2027,20.0,Tool move-in Q3-2026; production 2027
+Fab 21 Phase 3,TSMC,Arizona,USA,33.7712,-112.0741,Logic (2nm),Under construction,2029,30.0,Part of $165B US commitment
+Fab 18 (Tainan),TSMC,Tainan,Taiwan,23.1067,120.2760,Logic (5/3nm),Operational,2020,20.0,Makes NVIDIA datacenter GPUs - upstream of all HBM demand
+Fab 20 (Hsinchu),TSMC,Hsinchu,Taiwan,24.7736,120.9967,Logic (2nm),Operational,2025,20.0,First 2nm volume site
+Taylor Fab 1,Samsung,Texas,USA,30.5705,-97.4092,Logic (4-2nm),Operational,2026,17.0,Largest foreign investment in Texas history
+Taylor Fab 2,Samsung,Texas,USA,30.5705,-97.4092,Logic,Planned,2029,20.0,In regulatory review as of 2026
+Fab 52/62 (Ocotillo),Intel,Arizona,USA,33.2743,-111.8433,Logic (18A),Operational,2025,32.0,Intel 18A node; foundry ambitions
+Ohio One (Licking County),Intel,Ohio,USA,40.1264,-82.7191,Logic,Under construction,2030,28.0,Schedule slipped from 2025 to ~2030
+Leixlip Fab 34,Intel,Leixlip,Ireland,53.3626,-6.5266,Logic (Intel 4),Operational,2023,18.5,European leading-edge site

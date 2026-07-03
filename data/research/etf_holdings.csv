@@ -1,0 +1,12 @@
+holding,ticker,weight_pct,country,segment,role_in_memory_chain
+SK Hynix,000660.KS,24.8,South Korea,DRAM / HBM / NAND,HBM market leader (~60% share); primary NVIDIA HBM supplier
+Samsung Electronics,005930.KS,16.3,South Korea,DRAM / HBM / NAND / Foundry,Largest DRAM maker by bits; HBM4 challenger; vertically integrated
+Cash & Government Obligations,-,14.9,USA,Cash,Collateral / liquidity sleeve of the fund
+Kioxia Holdings,285A.T,6.6,Japan,NAND,Major NAND flash maker; former Toshiba Memory
+SanDisk,SNDK,5.1,USA,NAND,NAND flash pure-play spun off from Western Digital (Feb 2025)
+Micron Technology,MU,4.8,USA,DRAM / HBM / NAND,Only US-based DRAM maker; HBM share rising (~20%+); exiting consumer segment to focus on AI datacenter
+Western Digital,WDC,4.5,USA,HDD / Storage,Mass storage for data centers; NAND JV heritage
+Silicon Motion,SIMO,3.9,Taiwan,NAND controllers,Controller ICs that pair with NAND flash
+Winbond Electronics,2344.TW,3.5,Taiwan,Specialty DRAM / Flash,Niche and legacy memory supplier
+Nanya Technology,2408.TW,3.2,Taiwan,DRAM,Taiwanese DRAM maker (Formosa group)
+Other holdings,-,12.4,Various,Memory ecosystem,Test/packaging/module makers and smaller memory names
